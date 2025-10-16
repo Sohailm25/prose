@@ -1,0 +1,3 @@
+kind: openmm
+dataset_root: ${data.root}
+cache_dir: ${hydra:runtime.cwd}/.cache/pdb

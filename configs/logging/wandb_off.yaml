@@ -1,0 +1,10 @@
+enabled: false
+entity: null
+project: prose-adaptive-sampling
+group: null
+job_type: offline
+mode: disabled
+log_artifacts: false
+tags:
+  - offline
+log_dir: logs

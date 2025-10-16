@@ -1,0 +1,8 @@
+kind: torchscript
+checkpoint: ${hydra:runtime.cwd}/weights/transferable/prose_up_to_8aa.pth
+device: cpu
+sample_method: sample
+log_prob_method: log_prob
+sample_kwargs: {}
+log_prob_kwargs: {}
+com_key: null

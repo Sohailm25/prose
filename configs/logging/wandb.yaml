@@ -1,0 +1,12 @@
+enabled: true
+entity: null
+project: prose-adaptive-sampling
+group: null
+job_type: development
+mode: online
+log_artifacts: true
+tags:
+  - ais
+  - prose
+  - dev
+log_dir: logs

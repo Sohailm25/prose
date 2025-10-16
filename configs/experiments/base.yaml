@@ -1,0 +1,21 @@
+name: base
+runner: ais
+max_systems: 1
+sampler:
+  num_samples: 4096
+  clip_fraction: 0.002
+  schedule:
+    kind: geometric
+    stages: 32
+    gamma: 1.0
+  adaptive:
+    target_cess: 0.7
+    max_stages: 64
+move:
+  enabled: false
+  steps: 0
+  step_size: 0.0
+logging:
+  log_interval: 1
+  save_particles: true
+  save_metadata: true

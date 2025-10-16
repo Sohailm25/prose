@@ -1,17 +1,19 @@
-.DS_Store
+# Bytecode / caches
 __pycache__/
-.pytest_cache/
-.mypy_cache/
-*.py[cod]
-build/
-dist/
-.env
-.venv
-env/
-venv/
-*.egg-info/
-.idea/
-.vscode/
-*.log
-*.tmp
-results/
+*.pyc
+
+# Virtual environments
+.venv/
+.env/
+
+# Local data & artifacts
+data/
+logs/
+logs_backup/
+outputs/
+weights/
+.cache/
+.hf-cache/
+
+# OS junk
+.DS_Store

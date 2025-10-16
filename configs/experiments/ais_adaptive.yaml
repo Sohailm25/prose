@@ -1,0 +1,18 @@
+name: ais_adaptive
+runner: ais
+max_systems: 1
+sampler:
+  num_samples: 4096
+  clip_fraction: 0.002
+  schedule:
+    kind: adaptive
+  adaptive:
+    target_cess: 0.7
+    max_stages: 128
+  move:
+    enabled: false
+    steps: 0
+    step_size: 0.0
+logging:
+  save_particles: true
+  save_metadata: true

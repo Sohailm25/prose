@@ -1,0 +1,17 @@
+metrics:
+  - name: energy_w2
+    enabled: true
+  - name: tica_w2
+    enabled: true
+  - name: torsion_w2
+    enabled: true
+  - name: ess
+    enabled: true
+
+budgets:
+  energy_evaluations: 200000
+  walltime_minutes: null
+
+tics:
+  use_cached: true
+  lag_steps: 5

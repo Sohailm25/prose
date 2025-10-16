@@ -1,0 +1,12 @@
+defaults:
+  - _self_
+  - experiments: base
+  - data: manypeptides
+  - model: replay
+  - energy: openmm
+  - eval: metrics
+  - logging: wandb
+
+seed: 42
+device: cuda
+deterministic: true
